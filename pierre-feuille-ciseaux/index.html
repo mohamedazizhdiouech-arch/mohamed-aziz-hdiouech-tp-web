@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierre–Feuille–Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header><a href="../index.html">← Tous les projets</a></header>
+  <main>
+    <section class="intro"><p class="eyebrow">Jeu · Premier à 5 points</p><h1>Pierre–Feuille–Ciseaux</h1>
+      <p>Choisissez un symbole pour jouer contre l’ordinateur.</p></section>
+    <section class="score" aria-label="Scores">
+      <article><h2>Joueur</h2><p id="player-score">0</p></article>
+      <article><h2>Ordinateur</h2><p id="computer-score">0</p></article>
+    </section>
+    <section><h2>Votre choix</h2>
+      <div class="choices">
+        <button type="button" data-choice="pierre"><img src="images/pierre.svg" alt="">Pierre</button>
+        <button type="button" data-choice="feuille"><img src="images/feuille.svg" alt="">Feuille</button>
+        <button type="button" data-choice="ciseaux"><img src="images/ciseaux.svg" alt="">Ciseaux</button>
+      </div>
+    </section>
+    <section class="result"><h2>Résultat</h2><p id="round-result" role="status">Choisissez pour commencer.</p>
+      <button id="reset" type="button">Réinitialiser</button></section>
+    <section><h2>Historique des manches</h2><ol id="history"></ol><p id="empty">Aucune manche jouée.</p></section>
+  </main>
+<div class="student-credit">Mohamed Aziz Hdiouech · L2 BI · G2/1</div>
+</body>
+</html>
+

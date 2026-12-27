@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: #183746; background: #f8f5e9; font: 1rem/1.6 "Trebuchet MS", Verdana, sans-serif; }
+header, footer { background: #183746; color: #f8f5e9; padding: 1rem max(4%, calc((100% - 1080px) / 2)); }
+header, nav { display: flex; align-items: center; gap: 1.3rem; }
+header { justify-content: space-between; flex-wrap: wrap; }
+header a { color: #f8f5e9; text-decoration: none; }
+.brand { font: bold 1.7rem "Palatino Linotype", Palatino, serif; }
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+button, .button { background: #006b69; color: white; border: 0; border-radius: 8px; padding: .8rem 1.2rem; font: inherit; cursor: pointer; }
+#menu-toggle { display: none; }
+.hero { background: #f5dfaa; padding: 4rem max(4%, calc((100% - 1080px) / 2)); }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; color: #47616a; font-weight: bold; font-size: .8rem; }
+h1, h2, h3 { font-family: "Palatino Linotype", Palatino, serif; line-height: 1.2; }
+h1 { margin: .5rem 0; font-size: clamp(3rem, 9vw, 6rem); }
+h2 { font-size: 2.2rem; }
+.button { display: inline-block; text-decoration: none; }
+main > section:not(.hero) { max-width: 1080px; width: 92%; margin: 2.5rem auto; }
+.menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+article, form { background: white; border: 1px solid #a4c8bd; border-radius: 14px; }
+article { overflow: hidden; padding: 1rem; }
+article img { width: 100%; height: auto; display: block; border-radius: 9px; }
+article strong { color: #006b69; }
+form { max-width: 520px; display: grid; gap: .6rem; padding: 1.3rem; }
+input { padding: .7rem; border: 1px solid #8ca8a3; border-radius: 6px; font: inherit; }
+form button { justify-self: start; }
+@media (max-width: 700px) {
+  #menu-toggle { display: block; }
+  nav { display: none; width: 100%; flex-direction: column; align-items: flex-start; }
+  nav.open { display: flex; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .hero { padding: 2.5rem 4%; }
+}
+
+.student-credit { padding: 1.2rem 4%; text-align: center; font: 0.9rem/1.5 "Trebuchet MS", Verdana, sans-serif; color: inherit; border-top: 1px solid #8ca8a3; } 
+
+ h1, h2, h3 { font-family: "Palatino Linotype", Palatino, Georgia, serif; }

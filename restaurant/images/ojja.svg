@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img"><rect width="360" height="240" fill="#d9ebe2"/><rect x="254" y="104" width="89" height="24" rx="12" fill="#304853"/>
+<circle cx="161" cy="120" r="101" fill="#304853"/>
+<circle cx="161" cy="120" r="89" fill="#b84b26" stroke="#713521" stroke-width="4"/>
+<circle cx="161" cy="120" r="80" fill="#d25b2b"/>
+<g fill="#8d3324" stroke="#703024" stroke-width="2">
+<rect x="91" y="73" width="38" height="13" rx="6" transform="rotate(-26 110 80)"/>
+<rect x="189" y="72" width="38" height="13" rx="6" transform="rotate(35 208 79)"/>
+<rect x="92" y="145" width="40" height="13" rx="6" transform="rotate(28 112 151)"/>
+<rect x="178" y="162" width="39" height="13" rx="6" transform="rotate(-18 198 168)"/>
+</g>
+<g fill="#fff2ce"><ellipse cx="139" cy="106" rx="23" ry="19"/><ellipse cx="191" cy="126" rx="25" ry="20"/></g>
+<g fill="#f6ae22"><circle cx="139" cy="106" r="10"/><circle cx="191" cy="126" r="11"/></g>
+<g fill="#4a873d"><path d="M115 122 l22 4 -12 6z"/><path d="M154 65 l18 8 -16 3z"/><path d="M152 151 l17 8 -18 2z"/></g></svg>

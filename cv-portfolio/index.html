@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV / Portfolio personnel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header id="haut">
+    <nav aria-label="Navigation principale">
+      <a href="../index.html">Accueil des projets</a>
+      <a href="#formation">Formation</a><a href="#experience">Expériences</a>
+      <a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a>
+    </nav>
+    <section class="hero">
+      <img src="c:\Users\GIS\OneDrive\Bureau\ESEN\mohamed-aziz-hdiouech-web-v2\cv-portfolio\images\WhatsApp Image 2026-12-27 at 11.01.14 PM.jpeg" alt="Portrait illustré de profil" width="220" height="220">
+      <div><p class="eyebrow">Portfolio personnel</p><h1>Mohamed Aziz Hdiouech</h1>
+        <p>Étudiant en informatique de gestion · L2 BI · G2/1</p>
+        <button id="theme" type="button" aria-pressed="false">Mode sombre</button></div>
+    </section>
+  </header>
+  <main>
+    <section id="formation"><h2>Formation</h2><article><h3>Informatique de gestion</h3><p>ESEN – La Manouba · Formation en cours</p></article></section>
+    <section id="experience"><h2>Expériences et stages</h2><article><h3>Projet universitaire</h3><p>Travaux pratiques de programmation Web et réalisation de petites applications.</p></article></section>
+    <section id="competences"><h2>Compétences</h2><ul class="skills">
+      <li>HTML5 <span>Structure</span></li><li>CSS <span>Mise en page</span></li><li>JavaScript <span>Interactivité</span></li>
+    </ul></section>
+    <section id="projets"><h2>Projets</h2><div class="cards">
+      <article><h3>Restaurant</h3><p>Site vitrine et formulaire de réservation.</p><a href="../restaurant/index.html">Voir le site</a></article>
+      <article><h3>To-Do List</h3><p>Gestion des tâches avec sauvegarde locale.</p><a href="../todo-list/index.html">Voir l’application</a></article>
+    </div></section>
+    <section id="contact"><h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="nom">Nom</label><input id="nom" required>
+        <label for="email">E-mail</label><input id="email" type="email" required>
+        <label for="message">Message</label><textarea id="message" required rows="4"></textarea>
+        <button type="submit">Vérifier le message</button><p id="form-result" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><button id="top" type="button">Retour en haut ↑</button></footer>
+<div class="student-credit">Mohamed Aziz Hdiouech · L2 BI · G2/1</div>
+</body>
+</html>
+

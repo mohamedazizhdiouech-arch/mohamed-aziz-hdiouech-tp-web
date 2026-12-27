@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f5e9; color: #183746; font: 1rem/1.5 "Trebuchet MS", Verdana, sans-serif; }
+header, main { width: min(850px, 92%); margin: auto; }
+header { padding: 1.2rem 0; }
+a { color: #006b69; font-weight: bold; }
+.intro { padding: 1.5rem 0; }
+.eyebrow { color: #006b69; font-weight: bold; text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; }
+h1 { font-size: clamp(2rem, 6vw, 4rem); line-height: 1.1; margin: .3rem 0; }
+.score, .choices { display: grid; gap: 1rem; }
+.score { grid-template-columns: repeat(2, 1fr); }
+.score article, .result { padding: 1rem; border: 1px solid #a4c8bd; border-radius: 14px; background: white; }
+.score h2, .score p { margin: 0; }
+.score p { font-size: 2.5rem; font-weight: bold; color: #006b69; }
+.choices { grid-template-columns: repeat(3, 1fr); }
+button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid #a4c8bd; }
+.choices button { background: white; color: #183746; font-weight: bold; padding: 1rem; }
+.choices button:hover, .choices button:focus-visible { border-color: #006b69; background: #f5dfaa; }
+.choices img { display: block; width: min(100px, 90%); height: auto; margin: 0 auto .5rem; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+#reset { background: #006b69; color: white; padding: .7rem 1rem; }
+.result { margin: 1.5rem 0; }
+#history { padding-left: 1.5rem; }
+main { padding-bottom: 3rem; }
+@media (max-width: 500px) { .choices { gap: .4rem; } .choices button { padding: .5rem; } .score { gap: .5rem; } }
+
+.student-credit { padding: 1.2rem 4%; text-align: center; font: 0.9rem/1.5 "Trebuchet MS", Verdana, sans-serif; color: inherit; border-top: 1px solid #8ca8a3; } 
+
+ h1, h2, h3 { font-family: "Palatino Linotype", Palatino, Georgia, serif; }

@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #e0eee8; color: #183746; font: 1rem/1.5 "Trebuchet MS", Verdana, sans-serif; }
+header, main { width: min(760px, 92%); margin: auto; }
+header { padding: 1.2rem 0; }
+a { color: #006b69; font-weight: bold; }
+.intro { display: flex; align-items: center; gap: 1.5rem; padding: 2rem 0; }
+.intro img { width: 100px; height: auto; }
+.eyebrow { color: #006b69; font-weight: bold; letter-spacing: .1em; text-transform: uppercase; font-size: .75rem; }
+h1 { font-size: clamp(2.2rem, 8vw, 4.4rem); margin: .2rem 0; line-height: 1.1; }
+.panel { background: white; border: 1px solid #a4c8bd; border-radius: 16px; padding: 1.5rem; margin-bottom: 3rem; display: grid; gap: .65rem; }
+label { display: block; font-weight: bold; }
+input, select, button { font: inherit; border: 1px solid #8ca8a3; border-radius: 8px; padding: .75rem; width: 100%; background: white; color: #183746; }
+.units { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: .7rem; }
+button { background: #006b69; color: white; cursor: pointer; width: auto; }
+.result { background: #e0eee8; border-radius: 10px; padding: 1rem; margin-top: .8rem; }
+.result h3, .result p { margin: 0; }
+output { display: block; font-weight: bold; font-size: 1.7rem; overflow-wrap: anywhere; }
+#error { color: #47616a; }
+@media (max-width: 550px) { .units { grid-template-columns: 1fr; } button { justify-self: start; } .intro img { width: 65px; } .panel { padding: 1rem; } }
+
+.student-credit { padding: 1.2rem 4%; text-align: center; font: 0.9rem/1.5 "Trebuchet MS", Verdana, sans-serif; color: inherit; border-top: 1px solid #8ca8a3; } 
+
+ h1, h2, h3 { font-family: "Palatino Linotype", Palatino, Georgia, serif; }

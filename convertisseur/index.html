@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur d’unités</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header><a href="../index.html">← Tous les projets</a></header>
+  <main>
+    <section class="intro">
+      <img src="images/conversion.svg" alt="" width="110" height="110">
+      <div><p class="eyebrow">Outil de calcul</p><h1>Convertisseur</h1><p>Longueur, masse et température.</p></div>
+    </section>
+    <section class="panel" aria-labelledby="titre">
+      <h2 id="titre">Conversion d’unités</h2>
+      <label for="category">Catégorie</label>
+      <select id="category"><option value="length">Longueur</option><option value="mass">Masse</option><option value="temperature">Température</option></select>
+      <label for="value">Valeur à convertir</label><input id="value" type="number" step="any" value="1">
+      <div class="units">
+        <div><label for="from">Unité de départ</label><select id="from"></select></div>
+        <button id="swap" type="button" aria-label="Inverser les unités">⇄</button>
+        <div><label for="to">Unité d’arrivée</label><select id="to"></select></div>
+      </div>
+      <section class="result" aria-live="polite"><h3>Résultat</h3><output id="result"></output><p id="error"></p></section>
+    </section>
+  </main>
+<div class="student-credit">Mohamed Aziz Hdiouech · L2 BI · G2/1</div>
+</body>
+</html>
+

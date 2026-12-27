@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dar El Mida — Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#accueil">Dar El Mida</a>
+    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="../index.html">Projets</a><a href="#carte">La carte</a><a href="#apropos">À propos</a><a href="#reservation">Réserver</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero">
+      <p class="eyebrow">Cuisine tunisienne · Restaurant fictif</p>
+      <h1>Dar El Mida</h1><p>Les saveurs de Tunis à votre table.</p>
+      <a class="button" href="#carte">Découvrir la carte</a>
+    </section>
+    <section id="carte"><h2>La carte</h2><div class="menu-grid">
+      <article><img src="images/brik.svg" alt="Brik triangulaire avec un œuf"><h3>Brik à l’œuf</h3><p>Feuille croustillante, œuf, persil et citron.</p><strong>14 TND</strong></article>
+      <article><img src="images/ojja.svg" alt="Ojja aux merguez dans une poêle"><h3>Ojja aux merguez</h3><p>Merguez, œufs, poivrons et sauce tomate.</p><strong>22 TND</strong></article>
+      <article><img src="images/lablabi.svg" alt="Bol de lablabi aux pois chiches"><h3>Lablabi</h3><p>Pois chiches, pain, cumin et harissa.</p><strong>26 TND</strong></article>
+    </div></section>
+    <section id="apropos"><h2>À propos</h2><p>Dar El Mida est un restaurant imaginaire créé pour ce travail pratique. Sa carte présente trois spécialités tunisiennes.</p></section>
+    <section id="reservation"><h2>Réservation</h2>
+      <form id="booking-form" novalidate>
+        <label for="nom">Nom</label><input id="nom" required>
+        <label for="date">Date</label><input id="date" type="date" required>
+        <label for="personnes">Nombre de personnes</label><input id="personnes" type="number" min="1" max="20" step="1" required>
+        <button type="submit">Valider la réservation</button><p id="resultat" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><strong>Dar El Mida</strong><p>La Manouba · Contact de démonstration</p><p>Horaires : 12 h – 22 h</p></footer>
+<div class="student-credit">Mohamed Aziz Hdiouech · L2 BI · G2/1</div>
+</body>
+</html>
+

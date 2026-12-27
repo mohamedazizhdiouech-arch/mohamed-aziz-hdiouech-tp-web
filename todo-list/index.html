@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List — Mes révisions</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header><a href="../index.html">← Tous les projets</a></header>
+  <main>
+    <section class="intro">
+      <img src="images/liste.svg" alt="" width="110" height="110">
+      <div><p class="eyebrow">Organisation des études</p><h1>Mes révisions</h1><p>Ajoutez une tâche et cochez-la une fois terminée.</p></div>
+    </section>
+    <section aria-labelledby="liste-titre">
+      <h2 id="liste-titre">Ma liste</h2>
+      <form id="task-form">
+        <label for="task">Nouvelle tâche</label>
+        <div class="input-row"><input id="task" maxlength="160" required placeholder="Ex. Réviser les tableaux JavaScript"><button type="submit">Ajouter</button></div>
+      </form>
+      <p id="feedback" role="status"></p>
+      <div class="list-head"><p id="remaining" aria-live="polite"></p>
+        <div class="filters" aria-label="Filtrer les tâches">
+          <button type="button" data-filter="all" aria-pressed="true">Toutes</button>
+          <button type="button" data-filter="active" aria-pressed="false">Actives</button>
+          <button type="button" data-filter="done" aria-pressed="false">Terminées</button>
+        </div>
+      </div>
+      <ul id="task-list"></ul>
+      <p id="empty">Aucune tâche à afficher.</p>
+    </section>
+  </main>
+<div class="student-credit">Mohamed Aziz Hdiouech · L2 BI · G2/1</div>
+</body>
+</html>
+
